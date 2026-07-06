@@ -16955,6 +16955,114 @@
       },
       {
         category: 'math', type: 'multiple-choice',
+        text: 'A model estimates that at the end of each year from 2015 to 2020, the number of squirrels in a population was 150% more than the number of squirrels in the population at the end of the previous year. The model estimates that at the end of 2016, there were 180 squirrels in the population. Which of the following equations represents this model, where \\( n \\) is the estimated number of squirrels in the population \\( t \\) years after the end of 2015 and \\( t \\le 5 \\)?',
+        options: [
+          '\\( n = 72(1.5)^t \\)',
+          '\\( n = 72(2.5)^t \\)',
+          '\\( n = 180(1.5)^t \\)',
+          '\\( n = 180(2.5)^t \\)'
+        ],
+        correctAnswer: '\\( n = 72(2.5)^t \\)',
+        explanation: '<strong>Step-by-step:</strong> If the population is 150% more than the previous year, the growth factor is \\( 1 + 1.50 = 2.5 \\). The formula for exponential growth is \\( n = a(b)^t \\), where \\( a \\) is the initial amount and \\( b \\) is the growth factor. We are given that at the end of 2016 (when \\( t = 1 \\)), the population was 180. Plugging these values into the equation gives \\( 180 = a(2.5)^1 \\). Dividing both sides by 2.5 yields \\( a = 72 \\). Therefore, the equation representing this model is \\( n = 72(2.5)^t \\).',
+        incorrectExplanations: [
+          'This equation incorrectly uses 1.5 as the growth factor instead of adding 1.5 to 1 for a "150% more" increase.',
+          '',
+          'This equation incorrectly uses the population at \\( t = 1 \\) as the initial value and 1.5 as the growth factor.',
+          'This equation incorrectly uses the population at \\( t = 1 \\) as the initial value instead of calculating the population at \\( t = 0 \\).'
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
+        text: '\\[ 5x + 7y = 1 \\] <div style="height: 10px;"></div> \\[ ax + by = 1 \\]<br><br>In the given system of equations, \\( a \\) and \\( b \\) are constants. If the system has no solution, which of the following must be true?',
+        options: [
+          '\\( a = 5 \\)',
+          '\\( b = 7 \\)',
+          '\\( 5a = 7b \\)',
+          '\\( 7a = 5b \\)'
+        ],
+        correctAnswer: '\\( 7a = 5b \\)',
+        explanation: '<strong>Step-by-step:</strong> For a system of linear equations to have no solution, the lines must be parallel, meaning they have the exact same slope but different y-intercepts. If we rewrite both equations in slope-intercept form (\\( y = mx + b \\)), the slope of the first line is \\( -\\frac{5}{7} \\) and the slope of the second line is \\( -\\frac{a}{b} \\). Setting the slopes equal to each other gives \\( -\\frac{5}{7} = -\\frac{a}{b} \\), which simplifies to \\( \\frac{5}{7} = \\frac{a}{b} \\). Cross-multiplying this proportion yields \\( 5b = 7a \\).',
+        incorrectExplanations: [
+          'If \\( a = 5 \\) and \\( b = 7 \\), the equations would be identical and the system would have infinitely many solutions, not zero solutions.',
+          'If \\( a = 5 \\) and \\( b = 7 \\), the equations would be identical and the system would have infinitely many solutions, not zero solutions.',
+          'This equation represents an incorrect cross-multiplication of the slope ratio.',
+          ''
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
+        text: '\\[ (x^2 - c)(x + d) = 0 \\]<br><br>In the given equation, \\( c \\) and \\( d \\) are positive constants. Which of the following is a solution to the equation?',
+        options: [
+          '\\( -\\sqrt{c} \\)',
+          '\\( -\\sqrt{d} \\)',
+          '\\( -c \\)',
+          '\\( d \\)'
+        ],
+        correctAnswer: '\\( -\\sqrt{c} \\)',
+        explanation: '<strong>Step-by-step:</strong> To find the solutions to the equation, we set each factor equal to zero. Setting the first factor to zero gives \\( x^2 - c = 0 \\), which means \\( x^2 = c \\). Taking the square root of both sides gives \\( x = \\sqrt{c} \\) and \\( x = -\\sqrt{c} \\). Setting the second factor to zero gives \\( x + d = 0 \\), which means \\( x = -d \\). Looking at our answer choices, \\( -\\sqrt{c} \\) is the only option that matches one of these solutions.',
+        incorrectExplanations: [
+          '',
+          'This incorrectly takes the square root of \\( d \\) instead of solving \\( x + d = 0 \\).',
+          'This incorrectly omits the square root when solving \\( x^2 = c \\).',
+          'This incorrectly solves \\( x + d = 0 \\) as \\( x = d \\) instead of \\( x = -d \\).'
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
+        text: 'The equation \\( x^2 + (y - 1)^2 = 49 \\) represents circle A. Circle B is obtained by shifting circle A down 2 units in the xy-plane. Which of the following equations represents circle B?',
+        options: [
+          '\\( (x - 2)^2 + (y - 1)^2 = 49 \\)',
+          '\\( x^2 + (y - 3)^2 = 49 \\)',
+          '\\( x^2 + (y + 1)^2 = 49 \\)',
+          '\\( x^2 + (y - 1)^2 = 47 \\)'
+        ],
+        correctAnswer: '\\( x^2 + (y + 1)^2 = 49 \\)',
+        explanation: '<strong>Step-by-step:</strong> The standard equation for a circle is \\( (x - h)^2 + (y - k)^2 = r^2 \\), where \\( (h, k) \\) is the center of the circle. The center of circle A is \\( (0, 1) \\). Shifting the circle down 2 units affects the y-coordinate, making the new center \\( (0, -1) \\). Plugging this new center into the standard circle equation yields \\( (x - 0)^2 + (y - (-1))^2 = 49 \\), which simplifies to \\( x^2 + (y + 1)^2 = 49 \\).',
+        incorrectExplanations: [
+          'This equation incorrectly shifts the circle right 2 units instead of down 2 units.',
+          'This equation incorrectly shifts the circle up 2 units instead of down 2 units.',
+          '',
+          'This equation incorrectly subtracts 2 from the radius squared instead of adjusting the y-coordinate of the center.'
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
+        text: 'The polynomial \\( p(x) \\) is defined by \\( p(x) = ax^3 + bx^2 + cx + d \\), where \\( a \\), \\( b \\), \\( c \\), and \\( d \\) are constants. The polynomial has a remainder of 2 when divided by \\( x + 4 \\) and a remainder of -1 when divided by \\( x - 3 \\). Which of the following must be true?',
+        options: [
+          '\\( p(4) = 2 \\) and \\( p(3) = -1 \\)',
+          '\\( p(4) = -2 \\) and \\( p(-3) = 1 \\)',
+          '\\( p(-4) = 2 \\) and \\( p(3) = -1 \\)',
+          '\\( p(-4) = -2 \\) and \\( p(-3) = 1 \\)'
+        ],
+        correctAnswer: '\\( p(-4) = 2 \\) and \\( p(3) = -1 \\)',
+        explanation: '<strong>Step-by-step:</strong> According to the Polynomial Remainder Theorem, if a polynomial \\( p(x) \\) is divided by \\( x - k \\), the remainder is equal to \\( p(k) \\). When \\( p(x) \\) is divided by \\( x + 4 \\), which can be written as \\( x - (-4) \\), the value of \\( k \\) is -4. Since the remainder is 2, it must be true that \\( p(-4) = 2 \\). Similarly, when divided by \\( x - 3 \\), the value of \\( k \\) is 3. Since the remainder is -1, it must be true that \\( p(3) = -1 \\).',
+        incorrectExplanations: [
+          'This incorrectly uses the opposite sign for the \\( k \\) value when evaluating \\( p(x) \\) for the first divisor.',
+          'This incorrectly uses the opposite signs for both the \\( k \\) values and the remainders.',
+          '',
+          'This incorrectly uses the opposite signs for the remainders and the second \\( k \\) value.'
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
+        text: 'An object is launched upward from a platform. The function \\( h(t) = -16t^2 + 256t + 10 \\) models the height, in feet, of the object above the ground \\( t \\) seconds after it is launched. The object reaches a maximum height of 1,034 feet above the ground. Which of the following equations represents this situation?',
+        options: [
+          '\\( h(t) = -16(t - 8)^2 + 1034 \\)',
+          '\\( h(t) = -16(t - 8)^2 - 1034 \\)',
+          '\\( h(t) = -16(t - 16)^2 + 1034 \\)',
+          '\\( h(t) = -16(t - 16)^2 - 1034 \\)'
+        ],
+        correctAnswer: '\\( h(t) = -16(t - 8)^2 + 1034 \\)',
+        explanation: '<strong>Step-by-step:</strong> The vertex form of a quadratic function is \\( h(t) = a(t - h)^2 + k \\), where \\( (h, k) \\) is the vertex representing the maximum height. Since the maximum height is 1,034 feet, the value of \\( k \\) is 1034. To find the time \\( t \\) at which this maximum height occurs (the \\( h \\) coordinate of the vertex), we use the formula \\( t = \\frac{-b}{2a} \\) from the standard form equation \\( -16t^2 + 256t + 10 \\). Plugging in the values gives \\( t = \\frac{-256}{2(-16)} = \\frac{-256}{-32} = 8 \\). The vertex is \\( (8, 1034) \\), making the vertex form equation \\( h(t) = -16(t - 8)^2 + 1034 \\).',
+        incorrectExplanations: [
+          '',
+          'This equation incorrectly subtracts the maximum height instead of adding it.',
+          'This equation incorrectly calculates the time of the maximum height as 16 seconds instead of 8 seconds.',
+          'This equation incorrectly calculates the time of the maximum height and incorrectly subtracts the maximum height.'
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
         text: 'A right circular cylinder has a base diameter of 22 centimeters and a height of 6 centimeters. What is the volume, in cubic centimeters, of the cylinder?',
         options: ['\\( 66\\pi \\)', '\\( 132\\pi \\)', '\\( 726\\pi \\)', '\\( 2904\\pi \\)'],
         correctAnswer: '\\( 726\\pi \\)',
