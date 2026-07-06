@@ -18991,6 +18991,24 @@
       },
       {
         category: 'math', type: 'multiple-choice',
+        text: '\\[ 4x + 6y = 12 \\] <div style="height: 10px;"></div> \\[ y = 8 - cx \\]<br><br>In the given system of equations, \\( c \\) is a constant. If the system has no solution, what is the value of \\( c \\)?',
+        options: [
+          '\\( \\frac{2}{3} \\)',
+          '\\( \\frac{3}{4} \\)',
+          '\\( \\frac{4}{3} \\)',
+          '\\( \\frac{3}{2} \\)'
+        ],
+        correctAnswer: '\\( \\frac{2}{3} \\)',
+        explanation: '<strong>Step-by-step:</strong> For a system of linear equations to have no solution, the lines must be parallel, meaning they have the exact same slope but different y-intercepts. First, convert the top equation into slope-intercept form (\\( y = mx + b \\)). Subtract \\( 4x \\) from both sides to get \\( 6y = -4x + 12 \\). Divide everything by 6 to get \\( y = -\\frac{4}{6}x + 2 \\), which simplifies to \\( y = -\\frac{2}{3}x + 2 \\). The slope of this line is \\( -\\frac{2}{3} \\). The second equation, \\( y = 8 - cx \\), can be rewritten as \\( y = -cx + 8 \\), so its slope is \\( -c \\). Set the slopes equal to each other: \\( -c = -\\frac{2}{3} \\), which means \\( c = \\frac{2}{3} \\).',
+        incorrectExplanations: [
+          '',
+          'This is an incorrect calculation of the slope.',
+          'This is the reciprocal of the correct slope.',
+          'This is the negative reciprocal of the correct slope.'
+        ]
+      },
+      {
+        category: 'math', type: 'multiple-choice',
         text: 'A circle has center O, and points A and B lie on the circle. The measure of arc AB is \\( 45^\\circ \\) and the length of arc AB is 3 inches. What is the circumference, in inches, of the circle?',
         options: [
           '3',
