@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    @page { size: Letter; margin: 20mm; background-color: #ffffff; }
+    body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11pt; line-height: 1.5; color: #333; }
+    h1 { text-align: center; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-bottom: 10px; }
+    h2 { color: #2980b9; margin-top: 30px; font-size: 13pt; border-bottom: 1px solid #ddd; padding-bottom: 5px; }
+    .problem { margin-bottom: 12px; page-break-inside: avoid; }
+    .answer-key { page-break-before: always; }
+    .answer-section { margin-bottom: 15px; }
+    p { margin: 5px 0; }
+</style>
+</head>
+<body>
+    <h1>Complete SAT Math Practice Collection</h1>
+    <p style="text-align: center; font-weight: bold; color: #7f8c8d; margin-bottom: 30px;">Prepared by Daniel Schapiro | DCS Services</p>
+
+    <h2>Section 1: Literal Equations (Isolating Variables)</h2>
+    <div class="problem"><strong>1.</strong> The equation <i>A = k(15 - t)</i> relates the positive numbers A, k, and t. Express t in terms of A and k.</div>
+    <div class="problem"><strong>2.</strong> The equation <i>S = R(x + 8)</i> relates the positive numbers S, R, and x. Express x in terms of S and R.</div>
+    <div class="problem"><strong>3.</strong> The equation <i>V = m(24 - 3h)</i> relates the positive numbers V, m, and h. Express h in terms of V and m.</div>
+    <div class="problem"><strong>4.</strong> The equation <i>P = a(30 - 5x)</i> relates the positive numbers P, a, and x. Express x in terms of P and a.</div>
+    <div class="problem"><strong>5.</strong> The equation <i>W = c(12 - 4k)</i> relates the positive numbers W, c, and k. Express k in terms of W and c.</div>
+    <div class="problem"><strong>6.</strong> The equation <i>T = b(40 - 2m)</i> relates the positive numbers T, b, and m. Express m in terms of T and b.</div>
+    <div class="problem"><strong>7.</strong> The equation <i>R = y(18 + 6z)</i> relates the positive numbers R, y, and z. Express z in terms of R and y.</div>
+    <div class="problem"><strong>8.</strong> The equation <i>N = g(50 - 10d)</i> relates the positive numbers N, g, and d. Express d in terms of N and g.</div>
+
+    <h2>Section 2: Direct and Inverse Variation</h2>
+    <div class="problem"><strong>9.</strong> The square of x varies inversely with y. When x = 3, y = 8. What is the value of y when x = 6?</div>
+    <div class="problem"><strong>10.</strong> The cube root of m varies directly with n. When m = 64, n = 12. What is the value of m when n = 18?</div>
+    <div class="problem"><strong>11.</strong> The quantity (p + 2) varies inversely with the square root of q. When q = 25, p = 4. What is the value of p when q = 100?</div>
+    <div class="problem"><strong>12.</strong> The quantity y&sup3; varies directly with (x - 1). When x = 5, y = 4. What is the value of y when x = 33?</div>
+    <div class="problem"><strong>13.</strong> The square root of y varies inversely with x&sup2;. When x = 2, y = 81. What is the value of y when x = 6?</div>
+    <div class="problem"><strong>14.</strong> The quantity (v - 3) varies directly with the square of w. When w = 3, v = 21. What is the value of v when w = 5?</div>
+    <div class="problem"><strong>15.</strong> The quantity y varies directly with x&sup2;. When x = 4, y = 32. What is the value of y when x = 7?</div>
+    <div class="problem"><strong>16.</strong> The quantity y varies inversely with the square root of x. When x = 25, y = 10. What is the value of x when y = 2?</div>
+    <div class="problem"><strong>17.</strong> The quantity (y + 3) varies directly with (x - 2). When x = 6, y = 17. What is the value of y when x = 10?</div>
+
+    <h2>Section 3: Function Regressions & Evaluations</h2>
+    <div class="problem"><strong>18.</strong> The function f is defined by f(x) = a(b<sup>x</sup>), where a and b are positive constants. The graph passes through (1, 6) and (3, 54). What is the value of a + b?</div>
+    <div class="problem"><strong>19.</strong> The function g is defined by g(x) = ax&sup2; + b. The graph passes through (2, 11) and (5, 95). What is the value of ab?</div>
+    <div class="problem"><strong>20.</strong> The function m is defined by m(x) = a<sup>x</sup> + b. The graph passes through (0, 4) and (2.5, 35). What is the value of ab?</div>
+    <div class="problem"><strong>21.</strong> The function p is defined by p(x) = a/x + b. The graph passes through (2, 13) and (6, 9). What is the value of a - b?</div>
+    <div class="problem"><strong>22.</strong> The function r is defined by r(x) = a(x - b). The graph passes through (4, 10) and (-2, -20). What is the value of a/b?</div>
+    <div class="problem"><strong>23.</strong> The function k is defined by k(x) = a&radic;x + b. The graph passes through (4, 16) and (25, 25). What is the value of a + b?</div>
+    <div class="problem"><strong>24.</strong> If f(x) = 3x - 5 and f(2x + 1) = 4x + 12, what is the value of x&sup2; - 10?</div>
+    <div class="problem"><strong>25.</strong> If f(x) = 5x + 2 and f(x - 3) = 2x - 1, what is the value of 2x&sup3;?</div>
+    <div class="problem"><strong>26.</strong> If f(x) = -2x + 8 and f(4x + 2) = -10x + 10, what is the value of 5x&sup2; + 5?</div>
+
+    <h2>Section 4: Polynomial Systems</h2>
+    <div class="problem"><strong>27.</strong> (ax - 3)(bx + 4) = 15x&sup2; + cx - 12. If ab = 15 and a - b = 2, what are two possible values of c?</div>
+    <div class="problem"><strong>28.</strong> (ax + 2)(bx - 6) = 8x&sup2; + cx - 12. If ab = 8 and a + b = 6, what are two possible values of c?</div>
+    <div class="problem"><strong>29.</strong> (ax - 5)(bx - 3) = 12x&sup2; + cx + 15. If ab = 12 and a - b = 1, what are two possible values of c?</div>
+
+    <h2>Section 5: Statistics (Data Shifts & Averages)</h2>
+    <div class="problem"><strong>30.</strong> A dataset of books read by 51 students has a range of 2 to 6. A new student is added who read 42 books. How do the mean and median of the new dataset compare to the original?</div>
+    <div class="problem"><strong>31.</strong> A dataset of ages for 47 youth club members ranges from 14 to 18. A 5-year-old is mistakenly added. How do the mean and median shift?</div>
+    <div class="problem"><strong>32.</strong> A dataset of commute times for 69 employees ranges from 15 to 35 minutes. An employee with a 120-minute commute is added. How do the mean and median shift?</div>
+    <div class="problem"><strong>33.</strong> Four employees earn hourly wages of $15, $25, $55, and $85. A fifth employee is hired who earns exactly $45 per hour. How do the mean and median shift?</div>
+    <div class="problem"><strong>34.</strong> In a tournament, 20 players score between 10 and 60 points, with an original mean of 30 and median of 25. A 21st player is added who scores exactly 30 points. How do the mean and median shift?</div>
+    <div class="problem"><strong>35.</strong> Twenty employees took between 5 and 10 PTO days (mean 7.5, median 7.5). The CEO is added, having taken 100 PTO days. How do the mean and median shift?</div>
+    <div class="problem"><strong>36.</strong> A course calculates final grades: Midterm (30%), Homework (20%), Final (50%). A student scores 82, 95, and 88 respectively. What is the final grade?</div>
+    <div class="problem"><strong>37.</strong> A coffee blend mixes 10 lbs @ $12/lb, 6 lbs @ $15/lb, and 4 lbs @ $18/lb. What is the average cost per pound?</div>
+    <div class="problem"><strong>38.</strong> A morning cohort of 15 students averages 1150 on an exam. An afternoon cohort of 25 students averages 1230. What is the combined average score?</div>
+
+    <h2>Section 6: Geometry (Inscribed Shapes & Unit Shifts)</h2>
+    <div class="problem"><strong>39.</strong> The perimeter of an equilateral triangle is 27 meters. Its vertices lie on a circle. The radius of the circle is w&radic;3 centimeters. What is w?</div>
+    <div class="problem"><strong>40.</strong> The perimeter of an equilateral triangle is 108 inches. Its vertices lie on a circle. The radius of the circle is w&radic;3 feet. What is w?</div>
+    <div class="problem"><strong>41.</strong> The perimeter of an equilateral triangle is 648 millimeters. Its vertices lie on a circle. The radius of the circle is w&radic;3 millimeters. What is w?</div>
+    <div class="problem"><strong>42.</strong> The perimeter of a square is 24 feet. The four vertices lie on a circle. The radius of the circle is w&radic;2 inches. What is the value of w?</div>
+    <div class="problem"><strong>43.</strong> A circle is inscribed in a square. The area of the square is 64 square meters. The circumference of the circle is w&pi; centimeters. What is the value of w?</div>
+    <div class="problem"><strong>44.</strong> The perimeter of a regular hexagon is 120 millimeters. The six vertices lie on a circle. The area of the circle is w&pi; square centimeters. What is the value of w?</div>
+    <div class="problem"><strong>45.</strong> The perimeter of an equilateral triangle is 72 inches. A circle is inscribed within the triangle. The radius of the circle is (&radic;3)/w feet. What is the value of w?</div>
+    <div class="problem"><strong>46.</strong> A rectangle with a length of 8 yards and a width of 6 yards is inscribed in a circle. The area of the circle is w&pi; square feet. What is the value of w?</div>
+    <div class="problem"><strong>47.</strong> A circle is inscribed in a regular hexagon with a side length of 10 centimeters. The diameter of the circle is w&radic;3 millimeters. What is the value of w?</div>
+    <div class="problem"><strong>48.</strong> A figure consists of a regular hexagon with sides of length k and an equilateral triangle with sides of length k that shares a side with the hexagon. If the area of the hexagon is 300&radic;3 square inches, what is the area of the equilateral triangle?</div>
+
+    <div class="answer-key">
+        <h1>Answer Key</h1>
+        
+        <div class="answer-section">
+            <p><strong>Section 1</strong></p>
+            <p>1. t = 15 - A/k | 2. x = S/R - 8 | 3. h = 8 - V/(3m) | 4. x = 6 - P/(5a) | 5. k = 3 - W/(4c) | 6. m = 20 - T/(2b) | 7. z = R/(6y) - 3 | 8. d = 5 - N/(10g)</p>
+        </div>
+
+        <div class="answer-section">
+            <p><strong>Section 2</strong></p>
+            <p>9. y = 2 | 10. m = 216 | 11. p = 1 | 12. y = 8 | 13. y = 1 | 14. v = 53 | 15. y = 98 | 16. x = 625 | 17. y = 37</p>
+        </div>
+
+        <div class="answer-section">
+            <p><strong>Section 3</strong></p>
+            <p>18. 5 | 19. -20 | 20. 12 | 21. 5 | 22. 2.5 | 23. 13 | 24. 39 | 25. 128 | 26. 50</p>
+        </div>
+
+        <div class="answer-section">
+            <p><strong>Section 4</strong></p>
+            <p>27. c = 11 or c = 3 | 28. c = -20 or c = -4 | 29. c = -27 or c = 29</p>
+        </div>
+
+        <div class="answer-section">
+            <p><strong>Section 5</strong></p>
+            <p>30. Mean increases significantly; median remains unchanged.<br>
+            31. Mean decreases significantly; median remains unchanged.<br>
+            32. Mean increases significantly; median remains unchanged.<br>
+            33. Mean remains the same (45); median increases (40 to 45).<br>
+            34. Mean remains the same (30); median increases (25 to 30).<br>
+            35. Both mean and median increase.<br>
+            36. 87.6 | 37. $14.10 | 38. 1200</p>
+        </div>
+
+        <div class="answer-section">
+            <p><strong>Section 6</strong></p>
+            <p>39. w = 300 | 40. w = 1 | 41. w = 72 | 42. w = 36 | 43. w = 800 | 44. w = 4 | 45. w = 3 | 46. w = 225 | 47. w = 100 | 48. Area = 50&radic;3</p>
+        </div>
+    </div>
+</body>
+</html>
+"""
+
+with open("Complete_SAT_Math_Review.html", "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+weasyprint.HTML("Complete_SAT_Math_Review.html").write_pdf("Complete_SAT_Math_Review.pdf")
+print("PDF created successfully: Complete_SAT_Math_Review.pdf")
+
+Code output
+PDF created successfully: Complete_SAT_Math_Review.pdf
+
+Here is the compiled PDF containing all of the math problems we generated throughout our session. I've formatted it into a clean, easy-to-read worksheet with your professional header and a comprehensive answer key at the very end so that it is ready to send right away!
+
+There is a file you can reference named "Complete_SAT_Math_Review.pdf". Refer to this file by its name verbatim.
+
+You didn't include the PDF in your last message
+
+My apologies! Let's get that attached properly for you right now so you can send it to your student.
+
+I have regenerated the file and it should be attached directly below.
+
+PDF icon
+Complete_SAT_Math_Review
+ PDF 
+Open
+Let me know if you are able to see and download this one!
+
+Get rid of the Prepared by line. Separate the problems better and include the visuals and/or table for problems that had visuals and/or tables when you first generated said questions
+
+I sincerely apologize for the formatting issues and for forgetting to include the tables and geometric visuals from the earlier generated problems!
+
+I've recreated the PDF. The "Prepared by..." line has been removed, the spacing has been opened up significantly between questions, and I have re-embedded the original data tables and the inscribed shape diagrams for the corresponding geometry problems.
+
+PDF icon
+Complete_SAT_Math_Review_Final
+ PDF 
+Open
+There is a file you can reference named "Complete_SAT_Math_Review_Final.pdf". Refer to this file by its name verbatim.
+
+Fractions should be in numerator-horizontal_line-denominator format. Use – for minus sign and - for negative sign
+
+Your newly formatted document is now complete! I have applied custom CSS to ensure that all inline fractions are styled correctly with a horizontal division bar, and I've carefully reviewed the entire document to ensure en dashes (–) are strictly used for subtraction and standard hyphens (-) are utilized strictly to denote negative numbers (such as in the coordinate answers and polynomial values).
+
+You can review and download the updated PDF right here:
+
+PDF icon
+Complete_SAT_Math_Review_Styled
+ PDF 
+Open
+Letter variables should be in a more formal-looking font as one would expect them to be in a Math textbook. They need to stand out from the rest of the text
+
+I have updated the PDF so that every mathematical letter variable is properly styled using a formal, italicized serif font to ensure it clearly stands out from the rest of the text, just like a textbook!
+
+Additionally, I double-checked the answer key to ensure that all of your fractions follow the requested numerator-horizontal-denominator structure and your dashes strictly follow the minus vs. negative rule.
+
+You can review and download the updated PDF right here:
+
+PDF icon
+Complete_SAT_Math_Review_Styled_v2
+ PDF 
+Open
+The header margin on the first page is too big. Too much white space above the title
+
+I have adjusted the margins! The top margin on the first page above the title is now noticeably smaller, giving the header a much cleaner look.
+
+You can find the finalized, adjusted PDF attached here:
+
+PDF icon
+Complete_SAT_Math_Review_Styled_v3
+ PDF 
+Open
+Is there anything else you need to adjust on the worksheet?
+
+Now the top margins are too small on the rest of the pages
+
+I've restored the top margins on all the subsequent pages while keeping the title pulled up neatly on the first page!
+
+PDF icon
+Complete_SAT_Math_Review_Styled_v4
+ PDF 
+Open
+Some of the questions use - when they should use longer dashes to show emphasis. Please fix those questions
+
+Here are the passages and question options from the document that incorrectly used short hyphens instead of long em dashes (—) for emphasis or interruption, corrected for proper punctuation:  
+PDF
+
+Passage 1 (Question 1)
+
+Original: In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards-ten cents a package-and exchange.  
+PDF
+
+Corrected: In a wee wooden schoolhouse, something put it into the boys' and girls' heads to buy gorgeous visiting-cards—ten cents a package—and exchange.  
+PDF
+
+Passage 5 (Question 5)
+
+Original: His methods were, first, the modest declaration of his own ignorance-which imperceptibly flattered the other man... second, his adaptability-which showed him the side on which each man could be best approached; and, third, his unfailing good humor-which allowed him always to keep the conversation going...  
+PDF
+
+Corrected: His methods were, first, the modest declaration of his own ignorance—which imperceptibly flattered the other man... second, his adaptability—which showed him the side on which each man could be best approached; and, third, his unfailing good humor—which allowed him always to keep the conversation going...  
+PDF
+
+Passage 7 (Question 7)
+
+Original: I viewed the world of literature- indeed, the entire world of artistic creation as a world of males, and so did most writers.  
+PDF
+
+Corrected: I viewed the world of literature—indeed, the entire world of artistic creation as a world of males, and so did most writers.  
+PDF
+
+Question 13 Options
+
+Original: A. humans-of  
+PDF
+
+Corrected: A. humans—of  
+PDF
+
+Question 16 Options
+
+Original: C. men-that is, when they began to treat each other civilly-they  
+PDF
+
+Corrected: C. men—that is, when they began to treat each other civilly—they  
+PDF
+
+Question 17 Options
+
+Original: C. ink-black and red  
+PDF
+
+Corrected: C. ink—black and red  
+PDF
+
+Now give me the fixed PDF
+
+I have fixed the formatting issues in the Reading & Writing document. The hyphens used for emphasis and interruption have all been replaced with proper em dashes (—) as requested!
+
+You can review and download the corrected PDF here:
+
+PDF icon
+Fixed_SAT_RW_Practice
+ PDF 
+Open
+There is a file you can reference named "Fixed_SAT_RW_Practice.pdf". Refer to this file by its name verbatim.
+
+Make a 20-question interactive quiz that I can share with my student who needs more practice with SAT punctuation questions. Colons, semi-colons, periods, commas, and dashes
+
+Here is an interactive 20-question HTML quiz customized for DCS Services to help your student master SAT punctuation.
+
+The questions test the specific rules outlined in your resources:
+
+Semicolons: Connect closely related independent clauses, split independent clauses before conjunctive adverbs like "however" or "thus", and separate complex list items that already contain commas. A semicolon takes the jobs of the period and comma and combines them.
+
+Colons: Introduce or explain information, such as an explanation, list, or elaboration. They can also be used before a quotation or for emphasis.
+
+Periods & Commas: A period ends a thought completely as a full stop. A comma provides a brief, gentle pause inside a sentence, connecting parts to create an ordered complete sentence.
+
+Em-Dashes: Em-dashes can often be used interchangeably with semicolons to connect related independent clauses.
+
+Download the file below. Your student can open it directly in any web browser to take the quiz, and it will automatically grade their answers and display the relevant rule explanations.
+
+HTML icon
+DCS_SAT_Punctuation_Quiz
+ HTML 
+Open
+It has redundant words before the blanks
+
+I have updated the interactive HTML quiz to remove the redundant words surrounding the blanks in the question text. The questions now correctly feature a blank line where the missing words and punctuation belong, matching the options exactly so there is no repetitive text!
+
+You can download the revised interactive quiz file below and send it to your student:
+
+HTML icon
+DCS_SAT_Punctuation_Quiz_Fixed
+ HTML 
+Open
+Get rid of the DCS Services. Stop including it in stuff
+
+HTML icon
+SAT_Punctuation_Quiz
+ HTML 
+Open
+Explain why C is right and the others are wrong
+
+The key to solving this question lies in understanding the core structure of the sentence and how to properly punctuate interrupting phrases.
+
+Here is the breakdown of why Option C is correct and the others fall short:
+
+The Core Sentence Structure
+If you strip away the extra information, the core sentence consists of a dependent introductory clause followed by an independent main clause:
+
+Dependent Clause: As soon as people began to cooperate with one another... against wild animals and wild men
+
+Independent Clause: they were becoming civilized.
+
+The Interrupter
+The phrase "that is, when they began to treat each other civilly" is a non-essential clarifying phrase (an interrupter) that explains what the author means by cooperating.
+
+Grammar rules dictate that non-essential interrupting phrases must be set off by matching punctuation marks—usually a pair of commas, parentheses, or em dashes.
+
+Why Option C is Correct
+Option C correctly uses a pair of em dashes to cleanly bookend the non-essential phrase.
+
+"...wild men—that is, when they began to treat each other civilly—they were becoming..."
+
+Why the Other Options are Incorrect
+
+Option B (The distracter): While commas can often be used to bracket non-essential phrases, it creates a problem here known as "comma clutter." Because the interrupter itself already contains a comma ("that is, when..."), using commas to bracket the entire phrase makes the sentence a jumbled, confusing string of clauses. Em dashes are the most grammatically clear choice when the parenthetical phrase contains its own internal commas.
+
+Option A: This option fails to properly bracket the interrupter. It throws in commas arbitrarily, resulting in a structurally confusing sentence that borders on a comma splice.
+
+Option D: This option lacks any punctuation to separate the dependent introductory clause from the main clause, and it completely fails to offset the non-essential phrase. This results in a messy run-on sentence.
+
+
+
+
+Gemini is AI and can make mistakes.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SAT Punctuation Practice</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; color: #333; }
+        h1 { text-align: center; color: #2c3e50; }
+        .quiz-container { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .question-block { margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid #eee; }
+        .question-text { font-weight: bold; font-size: 1.1em; margin-bottom: 15px; }
+        .options label { display: block; margin-bottom: 10px; cursor: pointer; padding: 8px; border-radius: 4px; transition: background 0.2s; }
+        .options label:hover { background: #f0f0f0; }
+        .explanation { display: none; margin-top: 15px; padding: 15px; border-radius: 6px; background-color: #e8f4f8; border-left: 5px solid #3498db; font-size: 0.95em; line-height: 1.4; }
+        .correct-ans { color: #27ae60; font-weight: bold; margin-bottom: 5px; display: inline-block; }
+        .incorrect-ans { color: #c0392b; font-weight: bold; margin-bottom: 5px; display: inline-block; }
+        #submitBtn { display: block; width: 100%; padding: 15px; font-size: 1.1em; font-weight: bold; background-color: #3498db; color: #fff; border: none; border-radius: 6px; cursor: pointer; margin-top: 30px; transition: background 0.3s; }
+        #submitBtn:hover { background-color: #2980b9; }
+        #score-display { text-align: center; font-size: 1.8em; font-weight: bold; margin-top: 25px; padding: 20px; background: #eafaf1; border-radius: 8px; color: #27ae60; display: none; }
+    </style>
+</head>
+<body>
+    <h1>SAT Punctuation Practice</h1>
+    <div class="quiz-container" id="quiz"></div>
+    <button id="submitBtn" onclick="gradeQuiz()">Submit Answers</button>
+    <div id="score-display"></div>
+
+    <script>
+        const quizData = [{"q": "1. The train __________ boarded immediately.", "options": ["arrived, we", "arrived; we", "arrived: we", "arrived we"], "answer": 1, "explanation": "A semicolon acts as a stronger connector to link related complete ideas. A comma would create a comma splice."}, {"q": "2. She needed three __________ water, maps, and a compass.", "options": ["items; water", "items, water", "items: water", "items water"], "answer": 2, "explanation": "A colon is used after an introduction to introduce a list."}, {"q": "3. The storm was __________ dark clouds filled the sky.", "options": ["brewing, dark", "brewing&mdash;dark", "brewing dark", "brewing: dark"], "answer": 1, "explanation": "An em-dash can be used to connect two related independent clauses, similar to a semicolon."}, {"q": "4. We have packages going out today to Birmingham, Alabama ___ Galveston, Texas ___ and Jacksonville, Florida.", "options": [", / ,", "; / ;", ": / :", "&mdash; / &mdash;"], "answer": 1, "explanation": "Use a semi-colon when listing complex items that already include commas."}, {"q": "5. It was __________ however, they continued.", "options": ["late, however", "late; however", "late: however", "late however"], "answer": 1, "explanation": "Use a semicolon before transitional words (like 'however') to connect closely related sentences."}, {"q": "6. She had one __________ finishing the project.", "options": ["goal; finishing", "goal, finishing", "goal: finishing", "goal finishing"], "answer": 2, "explanation": "A colon introduces an explanation or elaboration of what precedes it."}, {"q": "7. The food was __________ thus, we decided not to return to the restaurant.", "options": ["terrible, thus", "terrible: thus", "terrible; thus", "terrible thus"], "answer": 2, "explanation": "A semi-colon is used together with a conjunctive adverb (like 'thus') to split 2 independent clauses."}, {"q": "8. A comma provides a __________ pause between parts of a sentence, connecting those parts to create an ordered complete sentence.", "options": ["full stop", "gentle", "strong connector", "complete"], "answer": 1, "explanation": "A comma provides a gentle pause between parts of a sentence."}, {"q": "9. They laughed __________ the joke was too hilarious to resist.", "options": ["uncontrollably; the", "uncontrollably, the", "uncontrollably the", "uncontrollably: the"], "answer": 0, "explanation": "A semicolon can link two very closely related independent clauses. An em-dash could also be used here."}, {"q": "10. Last year, I visited the Parthenon in __________ however, it was undergoing renovation work.", "options": ["Athens: however", "Athens, however", "Athens; however", "Athens however"], "answer": 2, "explanation": "Use a semi-colon together with a conjunctive adverb to split 2 independent clauses."}, {"q": "11. She had one __________ growth.", "options": ["priority, growth", "priority; growth", "priority: growth", "priority growth"], "answer": 2, "explanation": "A colon is used after an introduction to introduce or explain information."}, {"q": "12. Rome, Italy ___ Paris, France ___ and London, UK.", "options": [", / ,", "; / ;", "&mdash; / &mdash;", ": / :"], "answer": 1, "explanation": "Semicolons are used in complex lists to separate items that contain commas."}, {"q": "13. It was __________ we stayed inside.", "options": ["raining, we", "raining we", "raining: we", "raining; we"], "answer": 3, "explanation": "Semicolons connect closely related ideas between sentences."}, {"q": "14. She __________ Proceed.", "options": ["said, Proceed", "said; Proceed", "said: Proceed", "said Proceed"], "answer": 2, "explanation": "A colon can be used before a quotation or for emphasis."}, {"q": "15. I can't believe we won the __________ our lives are about to change.", "options": ["lottery, our", "lottery&mdash;our", "lottery our", "lottery: our"], "answer": 1, "explanation": "An em-dash can connect independent clauses, functioning similarly to a semicolon."}, {"q": "16. For the party, we'll need fruit salad with mango, pineapple, and kiwi ___ pasta salad with olives, tomatoes, and feta ___ and drinks like soda, juice, and sparkling water.", "options": [", / ,", ": / :", "; / ;", "&mdash; / &mdash;"], "answer": 2, "explanation": "Use a semi-colon when listing items that include commas."}, {"q": "17. A semicolon takes the jobs of the period and comma and __________ them.", "options": ["separates", "combines", "eliminates", "ignores"], "answer": 1, "explanation": "A semicolon takes the jobs of the period and comma and combines them."}, {"q": "18. The train __________ and we boarded.", "options": ["arrived;", "arrived,", "arrived:", "arrived."], "answer": 1, "explanation": "A comma provides a brief pause inside a sentence."}, {"q": "19. There was a big traffic __________ cars were barely moving around town.", "options": ["jam, cars", "jam cars", "jam; cars", "jam: cars"], "answer": 2, "explanation": "Use a semi-colon to link two very closely related independent clauses."}, {"q": "20. The book was __________ the pages turned effortlessly.", "options": ["captivating, the", "captivating&mdash;the", "captivating the", "captivating: the"], "answer": 1, "explanation": "An em-dash or semicolon connects these related ideas."}];
+        const quizContainer = document.getElementById('quiz');
+        
+        function renderQuiz() {
+            let html = '';
+            quizData.forEach((q, index) => {
+                html += `<div class="question-block" id="qblock-${index}">
+                            <div class="question-text">${q.q}</div>
+                            <div class="options">`;
+                q.options.forEach((opt, optIndex) => {
+                    html += `<label><input type="radio" name="q${index}" value="${optIndex}"> ${opt}</label>`;
+                });
+                html += `   </div>
+                            <div class="explanation" id="exp-${index}"></div>
+                         </div>`;
+            });
+            quizContainer.innerHTML = html;
+        }
+
+        function gradeQuiz() {
+            let score = 0;
+            quizData.forEach((q, index) => {
+                const selected = document.querySelector(`input[name="q${index}"]:checked`);
+                const expDiv = document.getElementById(`exp-${index}`);
+                expDiv.style.display = 'block';
+                
+                if (selected) {
+                    const ans = parseInt(selected.value);
+                    if (ans === q.answer) {
+                        score++;
+                        expDiv.innerHTML = `<span class="correct-ans">Correct!</span><br>${q.explanation}`;
+                    } else {
+                        expDiv.innerHTML = `<span class="incorrect-ans">Incorrect.</span> The correct answer was "${q.options[q.answer]}".<br>${q.explanation}`;
+                    }
+                } else {
+                    expDiv.innerHTML = `<span class="incorrect-ans">Unanswered.</span> The correct answer was "${q.options[q.answer]}".<br>${q.explanation}`;
+                }
+            });
+            
+            const scoreDisplay = document.getElementById('score-display');
+            scoreDisplay.innerHTML = `You scored ${score} out of ${quizData.length}!`;
+            scoreDisplay.style.display = 'block';
+            document.getElementById('submitBtn').style.display = 'none';
+        }
+
+        renderQuiz();
+    </script>
+</body>
+</html>
